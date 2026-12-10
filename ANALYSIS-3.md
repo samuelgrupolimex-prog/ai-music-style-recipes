@@ -1,3 +1,5 @@
+> **Note (2026-12-10):** this analysis covers the first 564 styles; the dataset now has over 1,000.
+
 # What to type instead of "Chopin style"
 
 **47 names this catalogue used to carry in its style prompts, and the words that replaced them.**

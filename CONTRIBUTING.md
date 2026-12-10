@@ -13,7 +13,7 @@ Open an issue with the **Settings correction** form. It asks for four things:
 
 ## Proposing a new style
 
-Use the **Propose a style** form: same shape, plus the style prompt you used. The catalogue documents 564 styles; gaps are welcome.
+Use the **Propose a style** form: same shape, plus the style prompt you used. The catalogue documents over 1,000 styles; gaps are welcome.
 
 ## Two rules
 

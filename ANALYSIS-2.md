@@ -1,3 +1,5 @@
+> **Note (2026-12-10):** this analysis covers the first 564 styles; the dataset now has over 1,000.
+
 # The 3 genres where BPM doesn't apply — and what to write instead
 
 There is a field in every AI music generator that looks compulsory and isn't. Tempo. You type a number, the model builds a grid, and everything you wrote gets laid across it. For 561 of the 564 styles in this catalogue that is exactly what you want. For three of them it is the single fastest way to destroy the track before the first bar.
