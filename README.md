@@ -47,6 +47,49 @@ The table gives you the sound. The section "What the numbers don't tell you" giv
 - **World folk traditions:** regional and traditional forms from across the map, each with its own tempo, structure and instrumentation.
 - Same schema, same four formats, still CC0 1.0. The three write-ups below were measured on the earlier catalogue and say so at the top.
 
+## Use it for a gift song / Úsalo para una canción de regalo
+
+The recipes above are the sound. If what you want is a finished song for someone — original lyrics from your story, sung and delivered — MUSAI Song makes it in these genres and for these occasions:
+
+*Las recetas son el sonido. Si quieres la canción terminada para alguien — letra original con tu historia, cantada y entregada — MUSAI Song la hace en estos géneros y ocasiones:*
+
+- **Mariachi** → https://musaisong.app/mariachi-personalizado
+- **Banda** → https://musaisong.app/banda-personalizada
+- **Norteño** → https://musaisong.app/norteno-personalizado
+- **Cumbia** → https://musaisong.app/cumbia-personalizada
+- **Bolero** → https://musaisong.app/bolero-personalizado
+- **Ballad / Balada** → https://musaisong.app/balada-personalizada
+- **Corridos** → https://musaisong.app/corridos-personalizados
+- **Birthday morning serenade / Serenata de cumpleaños** → https://musaisong.app/mananitas-personalizadas
+- **A song for Mom / Canción para mamá** → https://musaisong.app/cancion-para-mama
+- **Christmas song / Canción de Navidad** → https://musaisong.app/cancion-de-navidad
+- **Birthday song / Canción de cumpleaños** → https://musaisong.app/cancion-de-cumpleanos
+- **Any story, any style / Canción personalizada** → https://musaisong.app/cancion-personalizada
+- **Custom song, in English** → https://musaisong.app/en/custom-song
+
+## Browse the library
+
+Every style belongs to one of 18 families. Each link opens that family on the MUSAI Song styles page, in English and in Spanish:
+
+- **Asphalt and Diamonds** → [English](https://musaisong.app/en/styles#familia-asphalt-and-diamonds) · [Español: Asfalto y diamantes](https://musaisong.app/estilos#familia-asfalto-y-diamantes)
+- **Ballads That Break the Sky** → [English](https://musaisong.app/en/styles#familia-ballads-that-break-the-sky) · [Español: Baladas que rompen el cielo](https://musaisong.app/estilos#familia-baladas-que-rompen-el-cielo)
+- **Breathing Silence** → [English](https://musaisong.app/en/styles#familia-breathing-silence) · [Español: Silencio que respira](https://musaisong.app/estilos#familia-silencio-que-respira)
+- **Distant Worlds** → [English](https://musaisong.app/en/styles#familia-distant-worlds) · [Español: Mundos lejanos](https://musaisong.app/estilos#familia-mundos-lejanos)
+- **Dust and Highway** → [English](https://musaisong.app/en/styles#familia-dust-and-highway) · [Español: Polvo y carretera](https://musaisong.app/estilos#familia-polvo-y-carretera)
+- **Electric Roads** → [English](https://musaisong.app/en/styles#familia-electric-roads) · [Español: Caminos eléctricos](https://musaisong.app/estilos#familia-caminos-electricos)
+- **Fog and Nostalgia** → [English](https://musaisong.app/en/styles#familia-fog-and-nostalgia) · [Español: Niebla y nostalgia](https://musaisong.app/estilos#familia-niebla-y-nostalgia)
+- **Hall of Centuries** → [English](https://musaisong.app/en/styles#familia-hall-of-centuries) · [Español: Salón de los siglos](https://musaisong.app/estilos#familia-salon-de-los-siglos)
+- **Machines That Dream** → [English](https://musaisong.app/en/styles#familia-machines-that-dream) · [Español: Máquinas que sueñan](https://musaisong.app/estilos#familia-maquinas-que-suenan)
+- **Rain Romance** → [English](https://musaisong.app/en/styles#familia-rain-romance) · [Español: Romance de lluvia](https://musaisong.app/estilos#familia-romance-de-lluvia)
+- **Roots That Hold Fast** → [English](https://musaisong.app/en/styles#familia-roots-that-hold-fast) · [Español: Raíces que no se sueltan](https://musaisong.app/estilos#familia-raices-que-no-se-sueltan)
+- **Sacred Ground** → [English](https://musaisong.app/en/styles#familia-sacred-ground) · [Español: Tierra sagrada](https://musaisong.app/estilos#familia-tierra-sagrada)
+- **Smoke and Midnight** → [English](https://musaisong.app/en/styles#familia-smoke-and-midnight) · [Español: Humo y medianoche](https://musaisong.app/estilos#familia-humo-y-medianoche)
+- **Storm and Steel** → [English](https://musaisong.app/en/styles#familia-storm-and-steel) · [Español: Tormenta y acero](https://musaisong.app/estilos#familia-tormenta-y-acero)
+- **Street and Verse** → [English](https://musaisong.app/en/styles#familia-street-and-verse) · [Español: Calle y verso](https://musaisong.app/estilos#familia-calle-y-verso)
+- **Summer Sun** → [English](https://musaisong.app/en/styles#familia-summer-sun) · [Español: Sol de verano](https://musaisong.app/estilos#familia-sol-de-verano)
+- **The Edge of the Map** → [English](https://musaisong.app/en/styles#familia-the-edge-of-the-map) · [Español: El borde del mapa](https://musaisong.app/estilos#familia-el-borde-del-mapa)
+- **The Party That Never Ends** → [English](https://musaisong.app/en/styles#familia-the-party-that-never-ends) · [Español: Fiesta que no termina](https://musaisong.app/estilos#familia-fiesta-que-no-termina)
+
 ---
 
 ## How to use the three settings
