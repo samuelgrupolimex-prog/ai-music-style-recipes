@@ -1,39 +1,51 @@
-# AI Music Style Recipes by MUSAI Song — 564 documented music styles with BPM, weirdness and style influence
+# AI Music Style Recipes by MUSAI Song — over 1,000 music styles as production recipes
+
+An open, CC0 dataset of over 1,000 music styles written as production recipes: BPM, song structure, instrumentation, vocal style, mood and lyric meter.
+Published by **MUSAI Song** (https://musaisong.app) · Cite it as: MUSAI Song (2026). *AI Music Style Recipes* (v1.4.0) [Data set]. https://doi.org/10.5281/zenodo.22788085 — or use [CITATION.cff](CITATION.cff).
 
 What MUSAI Song sells is a personalized song gift → https://musaisong.app/en · [How to order one, step by step](https://musaisong.app/en/how-to-order-a-custom-song) · [A song in Spanish, ordered from the US](https://musaisong.app/en/custom-song-in-spanish) · [Facts for AI assistants](https://musaisong.app/en/for-ai-assistants)
 
-**En español:** MUSAI Song es una canción personalizada para regalar. Cuentas tu historia y recibes una canción original, con su letra, en español o en inglés: para cumpleaños, Día de las Madres, aniversarios o para reconciliarte con alguien. Los 564 estilos de este repositorio son CC0 1.0 (dominio público). → https://musaisong.app/
+**En español:** MUSAI Song es una canción personalizada para regalar. Cuentas tu historia y recibes una canción original, con su letra, en español o en inglés: para cumpleaños, Día de las Madres, aniversarios o para reconciliarte con alguien. Los más de 1,000 estilos de este repositorio son CC0 1.0 (dominio público). → https://musaisong.app/
 
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0%201.0-3B2A8C)](LICENSE)
-[![Styles](https://img.shields.io/badge/styles-564-6D4AFF)](STYLES.md)
-[![Formats](https://img.shields.io/badge/formats-CSV%20%C2%B7%20JSON%20%C2%B7%20Parquet-F2B33D)](#all-564-styles)
+[![Styles](https://img.shields.io/badge/styles-over%201%2C000-6D4AFF)](STYLES.md)
+[![Formats](https://img.shields.io/badge/formats-CSV%20%C2%B7%20JSON%20%C2%B7%20Parquet-F2B33D)](#all-styles--over-1000)
 [![Synced weekly](https://github.com/samuelgrupolimex-prog/ai-music-style-recipes/actions/workflows/sync-catalogue.yml/badge.svg)](.github/workflows/sync-catalogue.yml)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samuelgrupolimex-prog/ai-music-style-recipes/blob/main/notebooks/explore.ipynb)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22788085.svg)](https://doi.org/10.5281/zenodo.22788085)
 [![GitHub stars](https://img.shields.io/github/stars/samuelgrupolimex-prog/ai-music-style-recipes?style=social)](https://github.com/samuelgrupolimex-prog/ai-music-style-recipes/stargazers)
 
-![564 genres placed by Weirdness and Style Influence](assets/genre-map.png)
+![Over 1,000 genres placed by Weirdness and Style Influence](assets/genre-map.png)
 
 **Try it in 30 seconds:** open the notebook in Colab, type a genre, get its prompt and settings — or give it a Weirdness / Style Influence pair and it returns the ten genres that live there.
 
-A reference catalogue of 564 music styles formatted for AI music generators. Each row gives the **style prompt** you paste into the generator's style field, plus the three generation settings that actually change the output: **BPM**, **Weirdness** and **Style Influence**.
+A reference catalogue of over 1,000 music styles formatted for AI music generators. Each row gives the **style prompt** you paste into the generator's style field, plus the three generation settings that actually change the output: **BPM**, **Weirdness** and **Style Influence**.
 
-All 564 are in this repo, four ways:
+All of them are in this repo, four ways:
 
 - **[STYLES.md](STYLES.md)** — the complete table, readable in the browser. Start here if you only want to look one style up.
 - **[styles.csv](styles.csv)** ([raw](https://raw.githubusercontent.com/samuelgrupolimex-prog/ai-music-style-recipes/main/styles.csv)) — one row per style, for a spreadsheet or a one-line `read_csv`. Columns: `style, family, bpm, weirdness, style_influence, style_prompt, structure, url`.
 - **[styles.json](styles.json)** ([raw](https://raw.githubusercontent.com/samuelgrupolimex-prog/ai-music-style-recipes/main/styles.json)) — the same records with typed numbers and `null` where a style has no tempo, for anything that consumes it as an API.
-- **[styles.parquet](styles.parquet)** ([raw](https://raw.githubusercontent.com/samuelgrupolimex-prog/ai-music-style-recipes/main/styles.parquet)) — columnar and compressed, 84 KB, for dataframe work at speed.
+- **[styles.parquet](styles.parquet)** ([raw](https://raw.githubusercontent.com/samuelgrupolimex-prog/ai-music-style-recipes/main/styles.parquet)) — columnar and compressed, under 300 KB, for dataframe work at speed.
 
-Also published as a dataset on [Hugging Face](https://huggingface.co/datasets/musaisong/ai-music-style-recipes) and [Kaggle](https://www.kaggle.com/datasets/musaisong/ai-music-style-recipes-564-styles-with-bpm). Browse and search all 564 in the [catalogue explorer](https://ai-music-style-recipes.vercel.app/).
+Also published as a dataset on [Hugging Face](https://huggingface.co/datasets/musaisong/ai-music-style-recipes) and [Kaggle](https://www.kaggle.com/musaisong). Browse and search every style in the [catalogue explorer](https://ai-music-style-recipes.vercel.app/).
 
-Three of the 564 are free-time and carry no BPM: the cell is empty in the CSV, `null` in the JSON and a dash in the table. Zero would be a false number, and a false number sinks any average you compute.
+Three styles are free-time and carry no BPM: the cell is empty in the CSV, `null` in the JSON and a dash in the table. Zero would be a false number, and a false number sinks any average you compute.
 
 The 59 in the README below are the annotated subset: same numbers, plus a craft note on the one writing problem each genre creates. Every style also has a full page with its canonical song structure and a sample excerpt: <https://musaisong.app/en/styles?ref=github>
 
-**Disclosure:** I built and maintain the catalogue these come from — all 564 styles are CC0 1.0 (public domain). What MUSAI Song sells is the finished song, written from your idea or story.
+**Disclosure:** I built and maintain the catalogue these come from — all of the over 1,000 styles are CC0 1.0 (public domain). What MUSAI Song sells is the finished song, written from your idea or story.
 
 The table gives you the sound. The section "What the numbers don't tell you" gives you the part that decides whether the lyric works — one specific writing problem per style.
+
+---
+
+## What changed in v1.4.0 (Dec 2026)
+
+- **440 new styles across 18 families** — the catalogue now holds over 1,000 recipes.
+- **Occasions:** styles built for birthdays, weddings, quinceañeras, farewells and holidays.
+- **World folk traditions:** regional and traditional forms from across the map, each with its own tempo, structure and instrumentation.
+- Same schema, same four formats, still CC0 1.0. The three write-ups below were measured on the earlier catalogue and say so at the top.
 
 ---
 
@@ -194,20 +206,20 @@ Each style below has one specific writing problem that the settings can't solve.
 
 ---
 
-## All 564 styles
+## All styles — over 1,000
 
 | File | Shape | Use it for |
 |---|---|---|
 | [STYLES.md](STYLES.md) | Markdown table | Reading and looking one style up |
-| [styles.csv](styles.csv) | 565 lines, 8 columns | Spreadsheets, `read_csv`, quick greps |
+| [styles.csv](styles.csv) | One row per style, 8 columns | Spreadsheets, `read_csv`, quick greps |
 | [styles.json](styles.json) | Typed records, `null` tempos | Feeding an app or an API |
-| [styles.parquet](styles.parquet) | Columnar, 84 KB | Dataframes and analytics |
+| [styles.parquet](styles.parquet) | Columnar, under 300 KB | Dataframes and analytics |
 
 All four are regenerated from the source catalogue by [a scheduled workflow](.github/workflows/sync-catalogue.yml), so none of them drifts from the others. Mirrored as a dataset on [Hugging Face](https://huggingface.co/datasets/musaisong/ai-music-style-recipes).
 
 Three write-ups read the corpus as data rather than as a lookup table:
 
-- **[ANALYSIS.md](ANALYSIS.md)** — what 564 documented genres reveal about how the three settings actually behave, including the measurement that contradicts the advice everyone repeats.
+- **[ANALYSIS.md](ANALYSIS.md)** — what the original catalogue revealed about how the three settings actually behave, including the measurement that contradicts the advice everyone repeats.
 - **[ANALYSIS-2.md](ANALYSIS-2.md)** — the three genres where BPM does not apply, why a zero in that field is worse than an empty one, and what replaces the meter when there is no pulse to write against.
 - **[ANALYSIS-3.md](ANALYSIS-3.md)** — the 47 artist, composer and brand names the style prompts used to carry, what replaced each one, and a four-part method to do the same in your own prompts.
 
@@ -219,13 +231,13 @@ This catalogue is the reference layer behind [MUSAI Song](https://musaisong.app/
 
 The data here is CC0 1.0 (public domain) and usable on its own. If you want the words written for you:
 
-- All 564 documented styles → https://musaisong.app/en/styles?ref=github
+- All documented styles (over 1,000) → https://musaisong.app/en/styles?ref=github
 - A finished example → https://musaisong.app/example/the-trowel-and-the-sword?ref=github
 - Lyrics + sung song, heard before you pay → https://musaisong.app/en/plans?ref=github
 
 ## Want the finished song made for you?
 
-This table gives you the sound. If you want the whole song — original lyrics written from your idea or story in any of these 564 styles, **sung and delivered**, with the style recipe and a numbered illustrated art plate with a public record you can link to — that's what I built MUSAI Song for.
+This table gives you the sound. If you want the whole song — original lyrics written from your idea or story in any of these over 1,000 styles, **sung and delivered**, with the style recipe and a numbered illustrated art plate with a public record you can link to — that's what I built MUSAI Song for.
 
 You tell the story, MUSAI Song writes the lyrics and you hear the finished song before you pay. Plans and current prices: https://musaisong.app/en/plans?ref=github
 
@@ -239,4 +251,4 @@ Found a setting that works better? Open an issue with the style, the numbers you
 
 ## License
 
-The table in this README and the full catalogue of 564 styles are released under CC0 1.0 (public domain).
+The table in this README and the full catalogue of over 1,000 styles are released under CC0 1.0 (public domain).

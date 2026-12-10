@@ -1,3 +1,5 @@
+> **Note (2026-12-10):** this analysis covers the first 564 styles; the dataset now has over 1,000.
+
 # What 564 documented genres reveal about how AI music generators' settings actually behave
 
 Most advice about AI music generation settings is handed down rather than measured. You are told to keep weirdness somewhere around 20 to 40 and style influence somewhere around 70 to 90, and then you are left to work out the rest by burning credits. The advice is not wrong exactly. It is just untested, and when you test it against a large enough corpus, parts of it turn out to describe a space that does not exist.

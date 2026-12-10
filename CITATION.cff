@@ -1,15 +1,15 @@
 cff-version: 1.2.0
 message: "No attribution is required (CC0). If you cite it anyway, use this."
 type: dataset
-title: "AI Music Style Recipes: 564 documented music styles with BPM, weirdness and style influence"
+title: "AI Music Style Recipes: over 1,000 music styles as production recipes"
 authors:
-  - name: "MUSAI"
+  - name: "MUSAI Song"
     website: "https://musaisong.app"
 license: CC0-1.0
-version: "1.3.0"
-date-released: "2026-11-23"
+version: "1.4.0"
+date-released: "2026-12-10"
 doi: 10.5281/zenodo.22788085
 repository-code: "https://github.com/samuelgrupolimex-prog/ai-music-style-recipes"
 url: "https://musaisong.app/en/styles"
 keywords: [ai-music, ai-music-generator, style-prompts, music-genres, dataset]
-abstract: "A catalogue of 564 music styles formatted for AI music generators. Each record gives the style prompt plus BPM, Weirdness and Style Influence, the family, the canonical song structure and a link to the full style page."
+abstract: "An open, CC0 dataset of over 1,000 music styles written as production recipes, formatted for AI music generators. Each record gives the style prompt plus BPM, Weirdness and Style Influence, the family, the canonical song structure and a link to the full style page."
